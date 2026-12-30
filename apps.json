@@ -23,8 +23,14 @@
           ],
           "verified_note": "كله على محاكي حقيقي مش على جهازك، والـlogcat طلع نضيف من غير كراش.",
           "shots": [
-            { "src": "assets/shots/masareefy/home.webp", "alt": "مصاريفي — شاشة الرئيسية بمصاريف النهاردة" },
-            { "src": "assets/shots/masareefy/month.webp", "alt": "مصاريفي — شاشة الشهر وتقسيم البنود" }
+            {
+              "src": "assets/shots/masareefy/home.webp",
+              "alt": "مصاريفي — شاشة الرئيسية بمصاريف النهاردة"
+            },
+            {
+              "src": "assets/shots/masareefy/month.webp",
+              "alt": "مصاريفي — شاشة الشهر وتقسيم البنود"
+            }
           ],
           "links": {
             "apk": "https://github.com/moazmmu988-wq/masareefy/releases/latest/download/masareefy.apk",
@@ -47,8 +53,14 @@
           ],
           "verified_note": "الصور من تشغيل حقيقي على المحاكي، بس مفيش اختبار تلقائي بيتأكد من نص كل شكل — اللي في الصور هو اللي اتولد على الجهاز فعلًا.",
           "shots": [
-            { "src": "assets/shots/zakhrafa/shot-arabic.webp", "alt": "زخرفة — أشكال عربية" },
-            { "src": "assets/shots/zakhrafa/shot-latin-en.webp", "alt": "زخرفة — أشكال إنجليزي" }
+            {
+              "src": "assets/shots/zakhrafa/shot-arabic.webp",
+              "alt": "زخرفة — أشكال عربية"
+            },
+            {
+              "src": "assets/shots/zakhrafa/shot-latin-en.webp",
+              "alt": "زخرفة — أشكال إنجليزي"
+            }
           ],
           "links": {
             "apk": "https://github.com/moazmmu988-wq/zakhrafa/releases/latest/download/zakhrafa.apk",
@@ -71,8 +83,14 @@
           ],
           "verified_note": "لسه ما اشتغلتش على محاكي حقيقي — اللي فوق اتأكد في الاختبارات، والصور من رسم Compose مش من جهاز.",
           "shots": [
-            { "src": "assets/shots/habits/today.webp", "alt": "سلسلة عادات — شاشة النهاردة" },
-            { "src": "assets/shots/habits/detail.webp", "alt": "سلسلة عادات — تفاصيل عادة وشبكة الشهر" }
+            {
+              "src": "assets/shots/habits/today.webp",
+              "alt": "سلسلة عادات — شاشة النهاردة"
+            },
+            {
+              "src": "assets/shots/habits/detail.webp",
+              "alt": "سلسلة عادات — تفاصيل عادة وشبكة الشهر"
+            }
           ],
           "links": {
             "apk": "https://github.com/moazmmu988-wq/habits/releases/latest/download/habits.apk",
@@ -96,8 +114,14 @@
           ],
           "verified_note": "التشغيل على محاكي، فالصوت اتقاس من التطبيق نفسه مش من سماعة حقيقية.",
           "shots": [
-            { "src": "assets/shots/piano-tiles/02-classic-start.webp", "alt": "بيانو تايلز — بداية الكلاسيك" },
-            { "src": "assets/shots/piano-tiles/03-playing.webp", "alt": "بيانو تايلز — وسط اللعب" }
+            {
+              "src": "assets/shots/piano-tiles/02-classic-start.webp",
+              "alt": "بيانو تايلز — بداية الكلاسيك"
+            },
+            {
+              "src": "assets/shots/piano-tiles/03-playing.webp",
+              "alt": "بيانو تايلز — وسط اللعب"
+            }
           ],
           "links": {
             "apk": "https://github.com/moazmmu988-wq/piano-tiles/releases/latest/download/piano-tiles.apk",
@@ -121,8 +145,14 @@
           ],
           "verified_note": "التوليد على CI بيمشي على رد Gemini مزيّف مش على الشبكة الحقيقية — أول توليد حقيقي بيحصل بمفتاحك على موبايلك.",
           "shots": [
-            { "src": "assets/shots/app-forge/02-generate.webp", "alt": "ورشة — شاشة طلب تطبيق جديد" },
-            { "src": "assets/shots/app-forge/06-viewer-reopened.webp", "alt": "ورشة — تطبيق مولّد مفتوح من المكتبة" }
+            {
+              "src": "assets/shots/app-forge/02-generate.webp",
+              "alt": "ورشة — شاشة طلب تطبيق جديد"
+            },
+            {
+              "src": "assets/shots/app-forge/06-viewer-reopened.webp",
+              "alt": "ورشة — تطبيق مولّد مفتوح من المكتبة"
+            }
           ],
           "links": {
             "apk": "https://github.com/moazmmu988-wq/app-forge/releases/latest/download/appforge.apk",
@@ -146,9 +176,18 @@
           ],
           "verified_note": "المقارنة بالبصمة يعني أي رقم غلط ولو خانة واحدة كان البيلد هيفشل.",
           "shots": [
-            { "src": "assets/shots/hasba/02-factorial-100.webp", "alt": "حاسبة — نتيجة مضروب 100" },
-            { "src": "assets/shots/hasba/06-copy.webp", "alt": "حاسبة — نسخ النتيجة" },
-            { "src": "assets/shots/hasba/07-history.webp", "alt": "حاسبة — السجل" }
+            {
+              "src": "assets/shots/hasba/02-factorial-100.webp",
+              "alt": "حاسبة — نتيجة مضروب 100"
+            },
+            {
+              "src": "assets/shots/hasba/06-copy.webp",
+              "alt": "حاسبة — نسخ النتيجة"
+            },
+            {
+              "src": "assets/shots/hasba/07-history.webp",
+              "alt": "حاسبة — السجل"
+            }
           ],
           "links": {
             "apk": "https://github.com/moazmmu988-wq/hasba/releases/latest/download/hasba.apk",
@@ -172,8 +211,14 @@
           ],
           "verified_note": "آخر بيلد لسه شغال على GitHub دلوقتي؛ اللي فوق من آخر بيلد ناجح.",
           "shots": [
-            { "src": "assets/shots/mofakera/02-list.webp", "alt": "مفكرة — قايمة المفكرات" },
-            { "src": "assets/shots/mofakera/03-search.webp", "alt": "مفكرة — بحث عربي" }
+            {
+              "src": "assets/shots/mofakera/02-list.webp",
+              "alt": "مفكرة — قايمة المفكرات"
+            },
+            {
+              "src": "assets/shots/mofakera/03-search.webp",
+              "alt": "مفكرة — بحث عربي"
+            }
           ],
           "links": {
             "apk": "https://github.com/moazmmu988-wq/mofakera/releases/latest/download/mofakera.apk",
@@ -197,8 +242,14 @@
           ],
           "verified_note": "",
           "shots": [
-            { "src": "assets/shots/kalemat/01-level-1-start.webp", "alt": "لعبة كلمات — بداية المستوى الأول" },
-            { "src": "assets/shots/kalemat/03b-level-3-correct.webp", "alt": "لعبة كلمات — إجابة صحيحة في المستوى الثالث" }
+            {
+              "src": "assets/shots/kalemat/01-level-1-start.webp",
+              "alt": "لعبة كلمات — بداية المستوى الأول"
+            },
+            {
+              "src": "assets/shots/kalemat/03b-level-3-correct.webp",
+              "alt": "لعبة كلمات — إجابة صحيحة في المستوى الثالث"
+            }
           ],
           "links": {
             "apk": "https://github.com/moazmmu988-wq/kalemat/releases/latest/download/kalemat.apk",
@@ -222,14 +273,23 @@
           ],
           "verified_note": "الأنيميشن لسه بيتظبط دلوقتي — الشكل النهائي ممكن يتغير، وآخر بيلد شغال حالًا.",
           "shots": [
-            { "src": "assets/shots/qarea/01_catalogue.webp", "alt": "طلل — رف الكتب" },
-            { "src": "assets/shots/qarea/02_reader_page1.webp", "alt": "طلل — قراءة أول صفحة" }
+            {
+              "src": "assets/shots/qarea/01_catalogue.webp",
+              "alt": "طلل — رف الكتب"
+            },
+            {
+              "src": "assets/shots/qarea/02_reader_page1.webp",
+              "alt": "طلل — قراءة أول صفحة"
+            }
           ],
           "links": {
             "apk": "https://github.com/moazmmu988-wq/qarea/releases/latest/download/qarea.apk",
             "repo": "https://github.com/moazmmu988-wq/qarea",
             "extra": [
-              { "label": "معاينة الأنيميشن", "url": "https://moazmmu988-wq.github.io/intro/" }
+              {
+                "label": "معاينة الأنيميشن",
+                "url": "https://moazmmu988-wq.github.io/intro/"
+              }
             ]
           }
         },
@@ -284,7 +344,9 @@
           "built": [
             "حساب دقيق بدون إنترنت بعد ما الصفحة تفتح، على الموبايل والكمبيوتر."
           ],
-          "verified": ["الصفحة شغالة على GitHub Pages."],
+          "verified": [
+            "الصفحة شغالة على GitHub Pages."
+          ],
           "verified_note": "",
           "shots": [],
           "links": {
@@ -297,8 +359,12 @@
           "name": "دليل الدوا",
           "tagline": "دليل الأدوية المصرية: المادة الفعالة والبدايل، وبحث متسامح مع الأخطاء، وشغال أوفلاين.",
           "state": "live",
-          "built": ["بحث بالمادة الفعالة والبدايل، وزرار أقرب مكان."],
-          "verified": ["الصفحة شغالة على GitHub Pages."],
+          "built": [
+            "بحث بالمادة الفعالة والبدايل، وزرار أقرب مكان."
+          ],
+          "verified": [
+            "الصفحة شغالة على GitHub Pages."
+          ],
           "verified_note": "",
           "shots": [],
           "links": {
@@ -311,8 +377,12 @@
           "name": "دليل التحاليل",
           "tagline": "دليل التحاليل الطبية، وفيه قراءة ورقة التحليل بالكاميرا.",
           "state": "live",
-          "built": ["شرح التحاليل، وبحث متسامح مع الأخطاء، وقراءة ورقة التحليل بالكاميرا."],
-          "verified": ["الصفحة شغالة على GitHub Pages."],
+          "built": [
+            "شرح التحاليل، وبحث متسامح مع الأخطاء، وقراءة ورقة التحليل بالكاميرا."
+          ],
+          "verified": [
+            "الصفحة شغالة على GitHub Pages."
+          ],
           "verified_note": "",
           "shots": [],
           "links": {
@@ -325,8 +395,12 @@
           "name": "الأكل المصري",
           "tagline": "دليل أكل مصري: الأطباق وإيه اللي فيها وفين تلاقيها.",
           "state": "live",
-          "built": ["قايمة أكل ببحث متسامح مع الأخطاء وزرار أقرب مكان."],
-          "verified": ["الصفحة شغالة على GitHub Pages."],
+          "built": [
+            "قايمة أكل ببحث متسامح مع الأخطاء وزرار أقرب مكان."
+          ],
+          "verified": [
+            "الصفحة شغالة على GitHub Pages."
+          ],
           "verified_note": "",
           "shots": [],
           "links": {
@@ -339,8 +413,12 @@
           "name": "الأوراق الحكومية",
           "tagline": "دليل الأوراق والمستندات الحكومية: الورق المطلوب والخطوات.",
           "state": "live",
-          "built": ["شرح كل ورقة والمستندات المطلوبة والخطوات."],
-          "verified": ["الصفحة شغالة على GitHub Pages."],
+          "built": [
+            "شرح كل ورقة والمستندات المطلوبة والخطوات."
+          ],
+          "verified": [
+            "الصفحة شغالة على GitHub Pages."
+          ],
           "verified_note": "",
           "shots": [],
           "links": {
@@ -348,7 +426,8 @@
             "repo": "https://github.com/moazmmu988-wq/waraq"
           }
         }
-      ]
+      ],
+      "showEmptyShots": false
     }
   ]
 }

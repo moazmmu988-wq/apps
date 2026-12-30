@@ -87,7 +87,7 @@ function block(title, lines) {
   return wrap;
 }
 
-function card(item) {
+function card(item, showEmptyShots) {
   const article = el("article", "card");
 
   const head = el("div", "card-head");
@@ -108,7 +108,7 @@ function card(item) {
       strip.appendChild(img);
     });
     article.appendChild(strip);
-  } else {
+  } else if (showEmptyShots !== false) {
     article.appendChild(el("p", "no-shots", "مفيش صور من تشغيل موثّق بعد."));
   }
 
@@ -133,7 +133,7 @@ function section(sec, activeFilter) {
   const wrap = el("section", "section");
   wrap.appendChild(el("h2", null, sec.title));
   const grid = el("div", "grid");
-  items.forEach((item) => grid.appendChild(card(item)));
+  items.forEach((item) => grid.appendChild(card(item, sec.showEmptyShots)));
   wrap.appendChild(grid);
   return wrap;
 }
