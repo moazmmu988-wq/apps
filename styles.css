@@ -148,6 +148,8 @@ main { max-width: 1160px; margin: 0 auto; }
   align-items: start;
 }
 
+.grid-narrow { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+
 .card {
   background: var(--card);
   border: 1px solid var(--line);
@@ -221,6 +223,8 @@ main { max-width: 1160px; margin: 0 auto; }
 .shots::-webkit-scrollbar { height: 5px; }
 .shots::-webkit-scrollbar-thumb { background: rgba(229, 194, 122, 0.28); border-radius: 999px; }
 .shots::-webkit-scrollbar-track { background: transparent; }
+
+.shots-single { justify-content: center; }
 
 .shots img {
   height: 268px;
@@ -309,5 +313,7 @@ main { max-width: 1160px; margin: 0 auto; }
   body { padding: 0 12px 48px; }
   .top { padding-top: 44px; }
   .grid { grid-template-columns: 1fr; }
-  .shots img { height: 230px; }
+  .shots-single { justify-content: center; }
+
+.shots img { height: 230px; }
 }

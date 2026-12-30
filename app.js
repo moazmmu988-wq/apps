@@ -98,7 +98,7 @@ function card(item, showEmptyShots) {
   if (item.tagline) article.appendChild(el("p", "tagline", item.tagline));
 
   if (item.shots && item.shots.length) {
-    const strip = el("div", "shots");
+    const strip = el("div", item.shots.length === 1 ? "shots shots-single" : "shots");
     item.shots.forEach((shot) => {
       const img = el("img");
       img.src = shot.src;
@@ -132,7 +132,7 @@ function section(sec, activeFilter) {
 
   const wrap = el("section", "section");
   wrap.appendChild(el("h2", null, sec.title));
-  const grid = el("div", "grid");
+  const grid = el("div", sec.id === "sites" ? "grid grid-narrow" : "grid");
   items.forEach((item) => grid.appendChild(card(item, sec.showEmptyShots)));
   wrap.appendChild(grid);
   return wrap;
