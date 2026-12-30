@@ -348,7 +348,12 @@
             "الصفحة شغالة على GitHub Pages."
           ],
           "verified_note": "",
-          "shots": [],
+          "shots": [
+            {
+              "src": "assets/shots/hisab/home.webp",
+              "alt": "حاسبة الويب — الصفحة الرئيسية"
+            }
+          ],
           "links": {
             "site": "https://moazmmu988-wq.github.io/hisab/",
             "repo": "https://github.com/moazmmu988-wq/hisab"
@@ -366,7 +371,12 @@
             "الصفحة شغالة على GitHub Pages."
           ],
           "verified_note": "",
-          "shots": [],
+          "shots": [
+            {
+              "src": "assets/shots/dawa/home.webp",
+              "alt": "دليل الدوا — الصفحة الرئيسية"
+            }
+          ],
           "links": {
             "site": "https://moazmmu988-wq.github.io/dawa/",
             "repo": "https://github.com/moazmmu988-wq/dawa"
@@ -384,7 +394,12 @@
             "الصفحة شغالة على GitHub Pages."
           ],
           "verified_note": "",
-          "shots": [],
+          "shots": [
+            {
+              "src": "assets/shots/tahlil/home.webp",
+              "alt": "دليل التحاليل — الصفحة الرئيسية"
+            }
+          ],
           "links": {
             "site": "https://moazmmu988-wq.github.io/tahlil/",
             "repo": "https://github.com/moazmmu988-wq/tahlil"
@@ -402,7 +417,12 @@
             "الصفحة شغالة على GitHub Pages."
           ],
           "verified_note": "",
-          "shots": [],
+          "shots": [
+            {
+              "src": "assets/shots/akel/home.webp",
+              "alt": "الأكل المصري — الصفحة الرئيسية"
+            }
+          ],
           "links": {
             "site": "https://moazmmu988-wq.github.io/akel/",
             "repo": "https://github.com/moazmmu988-wq/akel"
@@ -420,7 +440,12 @@
             "الصفحة شغالة على GitHub Pages."
           ],
           "verified_note": "",
-          "shots": [],
+          "shots": [
+            {
+              "src": "assets/shots/waraq/home.webp",
+              "alt": "الأوراق الحكومية — الصفحة الرئيسية"
+            }
+          ],
           "links": {
             "site": "https://moazmmu988-wq.github.io/waraq/",
             "repo": "https://github.com/moazmmu988-wq/waraq"
